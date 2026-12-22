@@ -1,0 +1,30 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+Poblacion_Rejilla_Europea.csv
+
+# Entorno virtual
+.venv/
+
+# Datos y documentación
+datos/
+articulos/
+resultados/
+
+# Pesos de modelos
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Archivos temporales
+__pycache__/
+.ipynb_checkpoints/
+.env
+
+# Antiguo proyecto de R
+TFM/
+.Rproj.user/
+.Rhistory

@@ -28,3 +28,7 @@ __pycache__/
 TFM/
 .Rproj.user/
 .Rhistory
+
+# Repositorios externos
+/modelos/BOURBON/
+/modelos/POPCORN/
